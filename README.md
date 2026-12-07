@@ -58,11 +58,6 @@
 | Project | Description |
 |---|---|
 | 🛡️ Smart Anti-Drowsiness Alarm | Movement-based driver drowsiness detection system |
-| ⌨️ Typing Speed Test | Java-based typing speed application |
-| 🔐 Blockchain Secure Voting | Secure voting system using Python |
-| 🎓 Student Placement System | Student placement management project |
-| 📈 Linear Regression Analysis | Data analysis and prediction project |
-
 ---
 
 ## 📈 Contribution Activity
